@@ -15,4 +15,4 @@
  <i><b>w2i</b>, I'm offtab drawing most of the time;</i>
   <i><b>I'm okay w/ c+h</b></i>
 </p>
-<img align="right" src="https://files.catbox.moe/oebj4v.png">
+<sup> This thing is a bit of a wip sorry ,,</sup> <img align="right" src="https://files.catbox.moe/oebj4v.png">
