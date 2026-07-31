@@ -2,7 +2,7 @@
 
 
 
-![](https://files.catbox.moe/r7i9tm.png)
+![](https://files.catbox.moe/y3q9m0.png)
 <p align="center">
  <i>𝜗𝜚 <code>ᴍᴇɢᴜᴍɪノᴇʟʟɪᴇ</code>, she/her 𝜗𝜚</i>
 </p>
