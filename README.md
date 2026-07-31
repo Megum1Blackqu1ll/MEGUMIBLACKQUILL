@@ -12,6 +12,10 @@
   ,ㅤ,ㅤ,ㅤ,<br>
  <i><b>w2i</b>, I'm offtab drawing most of the time;</i>
   <i><b>feel free to c+h</b></i>
+
+<img width="1500" height="500" alt="vivia dni banner" src="https://github.com/user-attachments/assets/3a4a6b9d-aa1a-4eab-8615-be5368313e9b" />
+
+  
 </p>
 
   
